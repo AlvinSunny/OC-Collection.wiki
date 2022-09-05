@@ -161,4 +161,25 @@
 
 [iOS高级面试题整理](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/IOS-高级面试题整理)
 
+[AFNetworking了解](https://blog.csdn.net/weixin_51638861/article/details/124933698)
+
 [AFNetworking相关面试题](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/AFNetworking相关面试题)
+
+[iOS之网络优化](https://www.jianshu.com/p/66ee6798b99a)
+
+[iOS网络性能优化](https://www.jianshu.com/p/ff2343d4e29c)
+
+[引用计数](https://www.jianshu.com/p/0ecd91dc34aa)
+
+[iOS触摸事件全家桶](https://www.jianshu.com/p/c294d1bd963d?u_atoken=e22734b7-ee04-497f-964d-c6851a64c584&u_asession=01yIyh5DBqKVjoDrq6y4P1wCkcyPbFcZiLrpr5fGc4fJFZ-QPqr5Ox4po7iaQ7PxWgX0KNBwm7Lovlpxjd_P_q4JsKWYrT3W_NKPr8w6oU7K_OjiSgtg-DXaM2LQtW-Oedh4gB_rorF7cG9vr14abfLGBkFo3NEHBv0PZUm6pbxQU&u_asig=05dluCKDy68aj6pdg2LXMmpUKJFZAiEfpNfEJi1f87UNfedzAG9neDQZira60RhxmRwm41OE6MnPX3NKgGCfsDV6FMpqe6RBS_QyxM9OOpSsmXLJ41xjIdzkG7bcjYXzW6awb4eO4nMKYeGQKRQvPbQDe0HJk8KdRXzgRx8obesiL9JS7q8ZD7Xtz2Ly-b0kmuyAKRFSVJkkdwVUnyHAIJzYYgWxrRjurehaTxdwxJnrFd3UqFxe_Cn5hiTXd5VIhtU-X92pnuaZyu-ch7KXFYKu3h9VXwMyh6PgyDIVSG1W_u2APqEMWgMGvnLiL2ta5Yvsa4IXsNKGHOd3clcVPxzxwVmiUnYm4n_AdBPfHx1qF_kAPlA_p5QZu2oJheLSTSmWspDxyAEEo4kbsryBKb9Q&u_aref=TKclBPVVaD5aKwoCjaZuZMaTPQg%3D)
+
+[iOS性能优化探讨](https://www.jianshu.com/p/c83cb4eec901)
+
+[为什么iOS出现页面卡顿](http://events.jianshu.io/p/35dad7a1e0d9)
+
+[iOS-SDWebImage史上最详细介绍]( https://www.jianshu.com/p/5baeff2bc9d4)
+
+[Matrix for iOS macOS 卡顿监控原理](https://github.com/Tencent/matrix/wiki/Matrix-for-iOS-macOS-卡顿监控原理)
+
+[iOS微信内存监控](https://mp.weixin.qq.com/s/CiqMlEIp1Ir2EJSDGgMooQ)
+
