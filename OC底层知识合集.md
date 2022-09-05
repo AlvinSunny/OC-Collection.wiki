@@ -1,6 +1,16 @@
 ### OC基础
 
-[ OC、C 、C 的关系](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-底层---OC、C-、C--的关系)
+[Mach端口: 一切消息皆媒介](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/Mach端口:--一切消息皆媒介)
+
+[iOS程序（APP）运行中的内存分配](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-程序（APP）运行中的内存分配)
+
+[iOS沙盒](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-沙盒介绍)
+
+[iOS指针](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-指针)
+
+[iOS编译器](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS---关于编译器)
+
+[OC、C 、C 的关系](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-底层---OC、C-、C--的关系)
 
 [常用LLDB指令](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-底层---常用LLDB指令)
 
@@ -39,6 +49,12 @@
 [sizeof、 alignof、alignas](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-底层---sizeof、-alignof、alignas)
 
 [dispatch_source定时器](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS----dispatch_source定时器)
+
+[iOS关于控制器的生命周期](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-关于控制器的生命周期)
+
+[iOS关键字](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-关键字)
+
+[OC基本概念](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/OC基本概念)
 
 ### 多线程
 
@@ -133,9 +149,14 @@
 
 ### OC相关面试题
 
+[iOS 计算机基础面试题](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-计算机基础面试题)
+
 [OC对象的本质-面试题](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-底层---OC对象的本质-面试题)
 
 [KVC、KVO 相关面试题](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-底层---KVC、KVO-相关面试题)
 
+[iOS底层面试题汇总](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/IOS-底层面试题汇总)
+
+[iOS高级面试题整理](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/IOS-高级面试题整理)
 
 
