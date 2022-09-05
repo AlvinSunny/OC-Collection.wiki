@@ -135,6 +135,8 @@
 
 [为什么不能在init和dealloc函数中使用accessor方法](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/为什么不能在init和dealloc函数中使用accessor方法)
 
+[内存泄漏排查方法及原因分析](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-内存泄漏排查方法及原因分析)
+
 ### 性能优化
 
 [CPU、GPU优化](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-底层---性能优化之CPU、GPU)
