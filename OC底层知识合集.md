@@ -188,3 +188,5 @@
 [“杀死” App 上的疑难崩溃](https://view.inews.qq.com/a/20211202A05PBG00)
 
 [WBBlades处理bugly无法捕捉的崩溃](https://github.com/wuba/WBBlades/blob/master/README_CN.md)
+
+[二维码生成原理及解析代码](https://blog.csdn.net/inter_native/article/details/78281870)
