@@ -187,6 +187,8 @@
 
 [iOS 利用 RunLoop 原理去监控卡顿](https://www.jianshu.com/p/7829eef6e548)
 
+[你在开发中是怎么解决各种崩溃?](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/你在开发中是怎么解决各种崩溃的-？)
+
 [“杀死” App 上的疑难崩溃](https://view.inews.qq.com/a/20211202A05PBG00)
 
 [WBBlades处理bugly无法捕捉的崩溃](https://github.com/wuba/WBBlades/blob/master/README_CN.md)
