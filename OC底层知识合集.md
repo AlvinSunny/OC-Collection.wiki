@@ -18,6 +18,8 @@
 
 [常用LLDB指令](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-底层---常用LLDB指令)
 
+[浅谈设计模式、SOLID原则、封装、多态、继承](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/浅谈设计模式、SOLID原则、封装、多态、继承)
+
 [NSObject的内存本质alloc、init](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-底层---NSObject的内存本质alloc、init)
 
 [实例对象、类对象、元类对象](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-底层-实例对象、类对象、元类对象)
