@@ -197,6 +197,6 @@
 
 [内存泄漏排查方法及原因分析](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-内存泄漏排查方法及原因分析)
 
-[MLeaksFinder 原理](https://www.jianshu.com/p/f9fe46633b47)
+[MLeaksFinder 原理](https://www.jianshu.com/p/8579be32a538)
 
 [二维码生成原理及解析代码](https://blog.csdn.net/inter_native/article/details/78281870)
