@@ -1,6 +1,11 @@
 ### OC基础
 
+
 [Mach端口: 一切消息皆媒介](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/Mach端口:--一切消息皆媒介)
+
+[Linux进程内存布局](https://blog.csdn.net/limo120621/article/details/79756497)
+
+[iOS-Memory内存详解](https://www.sohu.com/a/406747045_208051)
 
 [iOS程序（APP）运行中的内存分配](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-程序（APP）运行中的内存分配)
 
