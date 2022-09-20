@@ -139,10 +139,6 @@
 
 [为什么不能在init和dealloc函数中使用accessor方法](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/为什么不能在init和dealloc函数中使用accessor方法)
 
-[内存泄漏排查方法及原因分析](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-内存泄漏排查方法及原因分析)
-
-[MLeaksFinder 原理](https://www.jianshu.com/p/f9fe46633b47)
-
 ### 性能优化
 
 [CPU、GPU优化](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-底层---性能优化之CPU、GPU)
@@ -196,5 +192,11 @@
 [“杀死” App 上的疑难崩溃](https://view.inews.qq.com/a/20211202A05PBG00)
 
 [WBBlades处理bugly无法捕捉的崩溃](https://github.com/wuba/WBBlades/blob/master/README_CN.md)
+
+[分析字节跳动解决OOM的在线Memory Graph技术实现](https://juejin.cn/post/6895583288451465230)
+
+[内存泄漏排查方法及原因分析](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-内存泄漏排查方法及原因分析)
+
+[MLeaksFinder 原理](https://www.jianshu.com/p/f9fe46633b47)
 
 [二维码生成原理及解析代码](https://blog.csdn.net/inter_native/article/details/78281870)
