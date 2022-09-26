@@ -198,9 +198,7 @@
 
 [iOS -离屏渲染](https://blog.csdn.net/qq_30963589/article/details/121457230)
 
-[iOS GIF动画加载](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-GIF动画加载)
-
-[iOS GIF动画加载框架-FLAnimatedImage解读](https://www.jianshu.com/p/10644979f01c)
+[iOS GIF动画加载框架-FLAnimatedImage解读](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-GIF动画加载)
 
 [iOS 深入分析大图显示问题](https://juejin.cn/post/6844903597549813767)
 
