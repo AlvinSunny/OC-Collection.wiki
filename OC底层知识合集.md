@@ -168,6 +168,8 @@
 
 [iOS高级面试题整理](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/IOS-高级面试题整理)
 
+[2022年iOS面试题简答题]()
+
 [AFNetworking了解](https://blog.csdn.net/weixin_51638861/article/details/124933698)
 
 [AFNetworking相关面试题](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/AFNetworking相关面试题)
@@ -187,6 +189,14 @@
 [iOS 利用 RunLoop 原理去监控卡顿](https://www.jianshu.com/p/7829eef6e548)
 
 [iOS-SDWebImage史上最详细介绍]( https://www.jianshu.com/p/5baeff2bc9d4)
+
+[iOS图片加载速度极限优化—FastImageCache解析](https://blog.csdn.net/sqc3375177/article/details/44657235)
+
+[iOS图片加载渲染的优化](https://blog.csdn.net/develop_csdn/article/details/123665806)
+
+[iOS -离屏渲染](https://blog.csdn.net/qq_30963589/article/details/121457230)
+
+[iOS GIF动画加载框架-FLAnimatedImage解读](https://www.jianshu.com/p/10644979f01c)
 
 [Matrix for iOS macOS 卡顿监控原理](https://github.com/Tencent/matrix/wiki/Matrix-for-iOS-macOS-卡顿监控原理)
 
