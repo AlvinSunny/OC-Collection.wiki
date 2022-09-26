@@ -202,6 +202,8 @@
 
 [iOS GIF动画加载框架-FLAnimatedImage解读](https://www.jianshu.com/p/10644979f01c)
 
+[iOS 深入分析大图显示问题](https://juejin.cn/post/6844903597549813767)
+
 [Matrix for iOS macOS 卡顿监控原理](https://github.com/Tencent/matrix/wiki/Matrix-for-iOS-macOS-卡顿监控原理)
 
 [iOS微信内存监控](https://mp.weixin.qq.com/s/CiqMlEIp1Ir2EJSDGgMooQ)
