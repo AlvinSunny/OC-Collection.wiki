@@ -190,6 +190,8 @@
 
 [iOS-SDWebImage史上最详细介绍]( https://www.jianshu.com/p/5baeff2bc9d4)
 
+[iOS 图片使用探究（1）-- 图片基础知识+图片格式](https://www.jianshu.com/p/b5c11c10e10a)
+
 [iOS 图片渲染的原理](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-图片渲染的原理)
 
 [iOS图片加载速度极限优化—FastImageCache解析](https://blog.csdn.net/sqc3375177/article/details/44657235)
