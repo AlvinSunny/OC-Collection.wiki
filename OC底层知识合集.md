@@ -184,7 +184,13 @@
 
 [iOS性能优化探讨](https://www.jianshu.com/p/c83cb4eec901)
 
+[iOS 底层原理：界面优化](https://mp.weixin.qq.com/s/Zvk5LI2Qoag0hg10KwoMSQ)
+
 [为什么iOS出现页面卡顿](http://events.jianshu.io/p/35dad7a1e0d9)
+
+[iOS卡顿原因和性能优化](https://www.jianshu.com/p/f5e8894350e1)
+
+[ios中滑动tableView卡顿的缘由有哪些？](https://www.jianshu.com/p/cc71d2c30083)
 
 [iOS 利用 RunLoop 原理去监控卡顿](https://www.jianshu.com/p/7829eef6e548)
 
@@ -198,9 +204,13 @@
 
 [iOS 图片加载速度极限优化—FastImageCache解析](https://blog.csdn.net/sqc3375177/article/details/44657235)
 
+[iOS 图像渲染及卡顿问题优化](https://juejin.cn/post/6874046143160909838)
+
 [iOS 图片加载渲染的优化](https://blog.csdn.net/develop_csdn/article/details/123665806)
 
 [iOS 离屏渲染](https://blog.csdn.net/qq_30963589/article/details/121457230)
+
+[iOS 离屏渲染分析/优化](https://www.jianshu.com/p/4ecefe4e4caf)
 
 [iOS GIF动画加载框架-FLAnimatedImage解读](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-GIF动画加载)
 
@@ -225,3 +235,6 @@
 [MLeaksFinder 原理](https://www.jianshu.com/p/8579be32a538)
 
 [二维码生成原理及解析代码](https://blog.csdn.net/inter_native/article/details/78281870)
+
+[iOS: 三种方法交换](https://www.jianshu.com/p/8aaddeb0c3d9)
+
