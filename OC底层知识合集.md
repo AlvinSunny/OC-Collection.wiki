@@ -196,25 +196,7 @@
 
 [iOS SDWebImage史上最详细介绍]( https://www.jianshu.com/p/5baeff2bc9d4)
 
-[iOS 图片使用探究（1）-- 图片基础知识+图片格式](https://www.jianshu.com/p/b5c11c10e10a)
-
-[iOS 图片使用探究（2）-- iOS 动效方案对比](https://www.jianshu.com/p/851307b49de4)
-
-[iOS 图片渲染的原理](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-图片渲染的原理)
-
-[iOS 图片加载速度极限优化—FastImageCache解析](https://blog.csdn.net/sqc3375177/article/details/44657235)
-
-[iOS 图像渲染及卡顿问题优化](https://juejin.cn/post/6874046143160909838)
-
-[iOS 图片加载渲染的优化](https://blog.csdn.net/develop_csdn/article/details/123665806)
-
-[iOS 离屏渲染](https://blog.csdn.net/qq_30963589/article/details/121457230)
-
-[iOS 离屏渲染分析/优化](https://www.jianshu.com/p/4ecefe4e4caf)
-
-[iOS GIF动画加载框架-FLAnimatedImage解读](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-GIF动画加载)
-
-[iOS 深入分析大图显示问题](https://juejin.cn/post/6844903597549813767)
+[iOS 性能优化之图片](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS--性能优化之图片)
 
 [iOS的文件内存映射——mmap](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS的文件内存映射——mmap)
 
