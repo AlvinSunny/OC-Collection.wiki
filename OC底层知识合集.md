@@ -242,3 +242,9 @@
 
 [iOS: 三种方法交换](https://www.jianshu.com/p/8aaddeb0c3d9)
 
+[iOS 启动优化-二进制重排篇](https://www.jianshu.com/p/bac56f5de2d7)
+
+
+
+
+
