@@ -224,7 +224,9 @@
 
 [你在开发中是怎么解决各种崩溃?](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/你在开发中是怎么解决各种崩溃的-？)
 
-[iOS-Memory内存详解](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-Memory内存详解)
+[iOS Memory内存详解](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS-Memory内存详解)
+
+[虚拟内存 & I/O & 零拷贝](https://mp.weixin.qq.com/s/DMWfSxrbu4kgCh4JCQ4XIQ)
 
 [“杀死” App 上的疑难崩溃](https://view.inews.qq.com/a/20211202A05PBG00)
 
