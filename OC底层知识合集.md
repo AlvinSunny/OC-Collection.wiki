@@ -216,6 +216,8 @@
 
 [iOS 深入分析大图显示问题](https://juejin.cn/post/6844903597549813767)
 
+[iOS的文件内存映射——mmap](https://github.com/AlvinSunny/OC-TheUnderlying/wiki/iOS的文件内存映射——mmap)
+
 [Matrix for iOS macOS 卡顿监控原理](https://github.com/Tencent/matrix/wiki/Matrix-for-iOS-macOS-卡顿监控原理)
 
 [iOS微信内存监控](https://mp.weixin.qq.com/s/CiqMlEIp1Ir2EJSDGgMooQ)
